@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints (large files, don't commit)
+# Note: Model directories (out_*/) are excluded but kept locally to show intermediate work
+out_*/
+out/model.safetensors
+out/config.json
+out/tokenizer*.json
+out/vocab.txt
+out/special_tokens_map.json
+out/dev_pred_*.json
+
+# Keep final deliverable
+!out/dev_pred.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
